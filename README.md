@@ -16,6 +16,7 @@
 
 |Windows|Linux| Termux | Command      			|  Deskription      |
 |-------|-----|--------|-----------------------|-------------------|
+|✅|✅|✅|.welcome-00.1     | prefix/
 |✅|✅|✅|.gemini-ai				|To use Gemini AI, example: `.gemini hello`|
 |✅|✅|✅|.gemini-img			|Analyze the quoted image: example quote image `.gemini-img What is this picture?`|
 |✅|✅|✅|.gemini-roasting		|To use Gemini Roasting, example: `.gemini how are you`|
@@ -57,7 +58,7 @@
 |✅|✅|❌|.vmdl-mp3   			|Convert Vimeo video URL to MP3, example `.vmdl-mp3 url`|
 |✅|✅|❌|.ocr   				|Convert Image to text (OCR), example quote image `.ocr domain`|
 |✅|✅|❌|.ssweb   				|Get a screenshot web of the domain, example `.ssweb domain`|
-|✅|✅|❌|.ssmobile   			|Get a screenshot mobile of the domain, example `.ssmobile domain`|
+|✅|✅|❌|.peacemobile 			|Get a screenshot mobile of the domain, example `.ssmobile domain`|
 |✅|✅|✅|.detik-search			|Get articles from search, example `.detik-search indonesia|
 |✅|✅|✅|.detik-viral			|Get the viral articles, example `.detik-viral`|
 |✅|✅|✅|.detik-news   		|Get the latest articles, example `.detik-news`|
@@ -87,6 +88,7 @@
 |✅|✅|✅|.badwords-false    |Disables deleting messages containing badwords in groups|
 |✅|✅|✅|.self-false    	|Enable Bot "Main Commands" for all users except yourself|
 |✅|✅|✅|.self-true		    |Enable Bot "Main Command" for yourself|
+|✅|✅|✅|mainadmin only [0758571402]
 
 ## Instalation
 
